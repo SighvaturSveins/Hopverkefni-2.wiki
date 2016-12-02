@@ -1,0 +1,1 @@
+Samantekt um verkáætlun:
